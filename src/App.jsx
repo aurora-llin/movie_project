@@ -1,6 +1,6 @@
 function App() {
   return (
-    <div className="bg-pink-200">App</div>
+    <div>App</div>
   )
 }
 
