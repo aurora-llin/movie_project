@@ -1,6 +1,6 @@
 function Title({title}) {
   return (
-    <h3>{title}</h3>
+    <h3 className="font-display text-headline-md text-on-primary">{title}</h3>
   )
 }
 
